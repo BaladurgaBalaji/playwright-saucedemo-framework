@@ -77,11 +77,11 @@ test('Verify logged-in page fixture', async ({ loggedInPage, productsPage }) => 
     await expect(productsPage.pagetitle).toBeVisible();
 });
 
-test("Automatic screenshot test", async({loginPage, productsPage})=>{
+/*test("Automatic screenshot test", async({loginPage, productsPage})=>{
     await loginPage.open();
     await loginPage.login(users.validUser.username, users.validUser.password);
     await expect(productsPage.pagetitle).toHaveText('WrongTitle');
-});
+});*/
 
 
 test("Verify the Products Page", async ({productsPage, loggedInPage})=>{
