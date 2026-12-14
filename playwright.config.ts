@@ -29,10 +29,10 @@ export default defineConfig({
       open: 'never',
     }],
     ['junit',{
-      outputFolder:'test-results/results.xml',
+      outputFile:'test-results/results.xml',
     }],
     ['json',{
-      outputFolder:'test-results/results.json',
+      outputFile:'test-results/results.json',
     }],
   ],
   /* Shared settings for all the projects below. See https://playwright.dev/docs/api/class-testoptions. */
